@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nome{
+    color: rgb(172, 8, 148);
+    background-color: #ffaae7;
+    padding: 10px;
+    font-size: 80px;
+    margin: 40px;
+    text-align: center;
+}
+.nome2{
+    color: #0f6404;
+    background-color:#9beb90;
+    padding: 10px;
+    margin: 20px;
+}
+.nome3{
+    color:#e7c400;
+    background-color:#f5e28b;
+    padding: 10px;
+    margin: 20px;
+}
+.nome4{
+    color:rgb(0, 98, 255);
+    background-color:rgb(176, 242, 255);
+    padding: 10px;
+    margin: 20px;
+}
+body{
+    background-color:#ffae5d;
+
+}
